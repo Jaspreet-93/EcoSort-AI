@@ -1,0 +1,30 @@
+# Python Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Local Datasets (too large for GitHub)
+data/
+RealWaste/
+balanced_waste_images/
+realwaste_dataset/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch checkpoints and training outputs
+*.pth
+*.pt
+training_curves.png
+
+# OS Specific
+.DS_Store
+Thumbs.db
+
+# Node dependencies and builds
+node_modules/
+dist/
+package-lock.json
+
